@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Метроном</title>
 <style>
-:root{color-scheme:light dark;--gl:color-mix(in srgb,var(--acc) 70%,#ffe2c8);--gd:color-mix(in srgb,var(--acc) 78%,#9c2f00);--bg:#e8ebf1;--hi:#fff;--lo:rgba(158,168,189,.7);--ink:#2f3648;--mute:#8a93a8;--acc:#ef7b2e;--tick:rgba(120,130,155,.4);--ridge:rgba(255,255,255,.9);--ridge2:rgba(120,130,150,.28);--b1:#e3e7ef;--b2:#fafbfd;--r1:#c3cad8;--r2:#e6e9f0;--sock:#d3d9e4;--sockl:rgba(255,255,255,.35);--hl:rgba(255,255,255,.9);--ic:#7d869b;--tk:rgba(85,95,120,.6)}
-@media (prefers-color-scheme:dark){:root{--bg:#1f2126;--hi:rgba(255,255,255,.045);--lo:rgba(0,0,0,.6);--ink:#e9ebef;--mute:#8b909c;--acc:#ff8a3d;--tick:rgba(190,195,210,.22);--ridge:rgba(255,255,255,.14);--ridge2:rgba(0,0,0,.4);--b1:#17191d;--b2:#272a30;--r1:#07080a;--r2:#14161a;--sock:#101216;--sockl:rgba(255,255,255,.02);--hl:rgba(255,255,255,.08);--ic:#8d92a0;--tk:rgba(205,210,225,.5)}}
+:root{color-scheme:light dark;--gl:color-mix(in srgb,var(--acc) 70%,#ffe2c8);--gd:color-mix(in srgb,var(--acc) 78%,#9c2f00);--bg:#e8ebf1;--hi:#fff;--lo:rgba(158,168,189,.7);--ink:#2f3648;--mute:#8a93a8;--acc:#ef7b2e;--tick:rgba(120,130,155,.4);--ridge:rgba(255,255,255,.9);--ridge2:rgba(120,130,150,.28);--b1:#e3e7ef;--b2:#fafbfd;--r1:#c3cad8;--r2:#e6e9f0;--sock:#d3d9e4;--sockl:rgba(255,255,255,.35);--hl:rgba(255,255,255,.9);--ic:#7d869b;--tk:rgba(85,95,120,.6);--gs:#eff2f7;--gsh:.06;--go0:.08;--go1:.95;--gi0:.95;--gi1:.07}
+@media (prefers-color-scheme:dark){:root{--bg:#1f2126;--hi:rgba(255,255,255,.045);--lo:rgba(0,0,0,.6);--ink:#e9ebef;--mute:#8b909c;--acc:#ff8a3d;--tick:rgba(190,195,210,.22);--ridge:rgba(255,255,255,.14);--ridge2:rgba(0,0,0,.4);--b1:#17191d;--b2:#272a30;--r1:#07080a;--r2:#14161a;--sock:#101216;--sockl:rgba(255,255,255,.02);--hl:rgba(255,255,255,.08);--ic:#8d92a0;--tk:rgba(205,210,225,.5);--gs:#101216;--gsh:.5;--go0:.55;--go1:.09;--gi0:.09;--gi1:.5}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 html{height:100%;height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 html,body{margin:0;overflow:hidden;overscroll-behavior:none;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif}
@@ -49,8 +49,8 @@ header{display:flex;align-items:center;justify-content:space-between;height:44px
 #knob{position:absolute;left:14%;top:14%;width:72%;height:72%;border-radius:50%;display:grid;place-items:center;isolation:isolate;background:var(--bg);box-shadow:-12px -12px 28px var(--hi),14px 16px 34px var(--lo),6px 8px 14px var(--lo);transition:transform .5s cubic-bezier(.34,1.56,.64,1),box-shadow .5s cubic-bezier(.34,1.56,.64,1)}
 .rg{position:absolute;inset:0;border-radius:50%;pointer-events:none}
 .rb{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(var(--ridge) 0 .55deg,transparent .55deg 1deg,var(--ridge2) 1deg 1.55deg,transparent 1.55deg 2deg);-webkit-mask-image:conic-gradient(from 0deg,transparent 0,transparent 9deg,#000 13deg,#000 347deg,transparent 351deg,transparent 360deg);mask-image:conic-gradient(from 0deg,transparent 0,transparent 9deg,#000 13deg,#000 347deg,transparent 351deg,transparent 360deg)}
-.ar{position:absolute;left:50%;top:1.5%;width:26px;height:23px;margin-left:-13px;overflow:visible;filter:drop-shadow(0 2px 2px rgba(0,0,0,.55))}
-.ar path{stroke:none}
+.pt{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 2px 2px rgba(0,0,0,.55))}
+.pt path{stroke:none}
 #knob.hit{transform:scale(.94);box-shadow:-3px -3px 9px var(--hi),4px 4px 11px var(--lo),0 0 0 2px var(--acc);transition-duration:.06s}
 #knob.hit::after{box-shadow:inset -3px -3px 8px var(--hi),inset 3px 3px 10px var(--lo)}
 #knob.hit span{color:var(--acc)}
@@ -115,7 +115,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
     <div id="dial">
       <svg id="ticks" viewBox="0 0 100 100" aria-hidden="true"></svg>
       <span class="lim" style="left:2%">MIN</span><span class="lim" style="right:2%">MAX</span>
-      <div id="knob" role="button" aria-label="Tap"><i class="rg"><i class="rb"></i><svg class="ar" viewBox="0 0 18 16" aria-hidden="true"><path d="M9 0 0 16h9z" style="fill:var(--gl)"/><path d="M9 0l9 16H9z" style="fill:var(--acc)"/></svg></i><span>TAP</span></div>
+      <div id="knob" role="button" aria-label="Tap"><i class="rg"><i class="rb"></i><svg class="pt" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 .5 43 13h7z" style="fill:var(--gl)"/><path d="M50 .5 57 13h-7z" style="fill:var(--acc)"/></svg></i><span>TAP</span></div>
     </div>
   </section>
 
@@ -166,7 +166,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 
   /* интерфейс */
   var N=81,tk=[];
-  var GROOVE='<defs><clipPath id="gc"><path clip-rule="evenodd" d="M0.5 50a49.5 49.5 0 1 0 99 0a49.5 49.5 0 1 0-99 0ZM9 50a41 41 0 1 0 82 0a41 41 0 1 0-82 0Z"/></clipPath><filter id="gb"><feGaussianBlur stdDeviation="1.1"/></filter><linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient><linearGradient id="gi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient></defs><circle cx="50" cy="50" r="45.25" fill="none" stroke-width="8.5" style="stroke:var(--sock)"/><g clip-path="url(#gc)"><circle cx="49.1" cy="48.9" r="45.25" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="8.5" filter="url(#gb)"/></g><circle cx="50" cy="50" r="49.5" fill="none" stroke="url(#go)" stroke-width=".8"/><circle cx="50" cy="50" r="41" fill="none" stroke="url(#gi)" stroke-width=".8"/>';
+  var GROOVE='<defs><clipPath id="gc"><path clip-rule="evenodd" d="M0.5 50a49.5 49.5 0 1 0 99 0a49.5 49.5 0 1 0-99 0ZM9 50a41 41 0 1 0 82 0a41 41 0 1 0-82 0Z"/></clipPath><filter id="gb"><feGaussianBlur stdDeviation="1.1"/></filter><linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000" style="stop-opacity:var(--go0)"/><stop offset="1" stop-color="#fff" style="stop-opacity:var(--go1)"/></linearGradient><linearGradient id="gi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" style="stop-opacity:var(--gi0)"/><stop offset="1" stop-color="#000" style="stop-opacity:var(--gi1)"/></linearGradient></defs><circle cx="50" cy="50" r="45.25" fill="none" stroke-width="8.5" style="stroke:var(--gs)"/><g clip-path="url(#gc)"><circle cx="49.1" cy="48.9" r="45.25" fill="none" stroke="#000" style="stroke-opacity:var(--gsh)" stroke-width="8.5" filter="url(#gb)"/></g><circle cx="50" cy="50" r="49.5" fill="none" stroke="url(#go)" stroke-width=".8"/><circle cx="50" cy="50" r="41" fill="none" stroke="url(#gi)" stroke-width=".8"/>';
   (function(){var s=$('ticks'),h='';for(var i=0;i<N;i++){var a=(-135+i*270/(N-1))*Math.PI/180,r1=i%10===0?42:43.8,r2=47.5,sx=Math.sin(a),cy=-Math.cos(a);h+='<line x1="'+(50+r1*sx).toFixed(2)+'" y1="'+(50+r1*cy).toFixed(2)+'" x2="'+(50+r2*sx).toFixed(2)+'" y2="'+(50+r2*cy).toFixed(2)+'"/>'}s.innerHTML=GROOVE+h;tk=s.querySelectorAll('line');for(var q=0;q<tk.length;q++)tk[q].style.setProperty('--lit','color-mix(in srgb,var(--gd) '+Math.round(q/(N-1)*100)+'%,var(--gl))')})();
   function paint(){
     $('bpm').textContent=bpm;$('sig').textContent=SIG[si][0];if(rg)spin();
