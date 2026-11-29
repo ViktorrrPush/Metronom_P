@@ -3,45 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Метроном: точный темп, Tap tempo, размеры и звуки клика. Работает офлайн.">
-<meta name="theme-color" content="#1f2126" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#e8ebf1" media="(prefers-color-scheme: light)">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Метроном">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="apple-touch-startup-image" href="splash/dark-1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1260x2736.png" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1260x2736.png" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait) and (prefers-color-scheme: light)">
-<link rel="apple-touch-startup-image" href="splash/dark-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: dark)">
-<link rel="apple-touch-startup-image" href="splash/light-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait) and (prefers-color-scheme: light)">
 <title>Метроном</title>
 <style>
-:root{color-scheme:light dark;--gl:color-mix(in srgb,var(--acc) 70%,#ffe2c8);--gd:color-mix(in srgb,var(--acc) 78%,#9c2f00);--bg:#e8ebf1;--hi:#fff;--lo:rgba(158,168,189,.7);--ink:#2f3648;--mute:#8a93a8;--acc:#ef7b2e;--tick:rgba(120,130,155,.4);--ridge:rgba(255,255,255,.9);--ridge2:rgba(120,130,150,.28);--b1:#e3e7ef;--b2:#fafbfd;--r1:#c3cad8;--r2:#e6e9f0;--sock:#d3d9e4;--sockl:rgba(255,255,255,.35);--hl:rgba(255,255,255,.9);--ic:#7d869b;--tk:rgba(85,95,120,.6);--gs:#eff2f7;--gsh:.06;--go0:.08;--go1:.95;--gi0:.95;--gi1:.07}
-@media (prefers-color-scheme:dark){:root{--bg:#1f2126;--hi:rgba(255,255,255,.045);--lo:rgba(0,0,0,.6);--ink:#e9ebef;--mute:#8b909c;--acc:#ff8a3d;--tick:rgba(190,195,210,.22);--ridge:rgba(255,255,255,.14);--ridge2:rgba(0,0,0,.4);--b1:#17191d;--b2:#272a30;--r1:#07080a;--r2:#14161a;--sock:#101216;--sockl:rgba(255,255,255,.02);--hl:rgba(255,255,255,.08);--ic:#8d92a0;--tk:rgba(205,210,225,.5);--gs:#101216;--gsh:.5;--go0:.55;--go1:.09;--gi0:.09;--gi1:.5}}
+:root{color-scheme:light dark;--gl:color-mix(in srgb,var(--acc) 70%,#ffe2c8);--gd:color-mix(in srgb,var(--acc) 78%,#9c2f00);--bg:#e8ebf1;--hi:#fff;--lo:rgba(158,168,189,.7);--ink:#2f3648;--mute:#8a93a8;--acc:#ef7b2e;--tick:rgba(120,130,155,.4);--ridge:rgba(255,255,255,.9);--ridge2:rgba(120,130,150,.28);--b1:#e3e7ef;--b2:#fafbfd;--r1:#c3cad8;--r2:#e6e9f0;--sock:#d3d9e4;--sockl:rgba(255,255,255,.35);--hl:rgba(255,255,255,.9);--ic:#7d869b;--tk:rgba(85,95,120,.6);--gs:#eff2f7;--gsh:.06;--go0:.08;--go1:.95;--gi0:.95;--gi1:.07;--sk:radial-gradient(circle at 50% 18%,#f6f8fa,#dde2e8);--sksh:0 8px 18px rgba(120,132,152,.42),inset 0 1px 1px #fff,0 0 0 2px rgba(255,255,255,.9);--cap:radial-gradient(circle at 50% 22%,#ffffff,#f1f4f7 62%,#dfe4ea);--capsh:0 6px 14px rgba(120,132,152,.4),inset 0 1px 1px #fff,inset 0 -3px 8px rgba(130,142,162,.25);--caphit:0 1px 3px rgba(120,132,152,.4),inset 0 3px 10px rgba(120,132,152,.4);--lbl:rgba(90,100,125,.7)}
+@media (prefers-color-scheme:dark){:root{--bg:#1f2126;--hi:rgba(255,255,255,.045);--lo:rgba(0,0,0,.6);--ink:#e9ebef;--mute:#8b909c;--acc:#ff8a3d;--tick:rgba(190,195,210,.22);--ridge:rgba(255,255,255,.14);--ridge2:rgba(0,0,0,.4);--b1:#17191d;--b2:#272a30;--r1:#07080a;--r2:#14161a;--sock:#101216;--sockl:rgba(255,255,255,.02);--hl:rgba(255,255,255,.08);--ic:#8d92a0;--tk:rgba(205,210,225,.5);--gs:#101216;--gsh:.5;--go0:.55;--go1:.09;--gi0:.09;--gi1:.5;--sk:radial-gradient(circle at 50% 18%,#23262c,#0e1013);--sksh:0 8px 18px rgba(0,0,0,.7),inset 0 1px 1px rgba(255,255,255,.14),0 0 0 2px #0a0b0d,0 0 0 3px rgba(255,255,255,.06);--cap:radial-gradient(circle at 50% 24%,#34373e,#16181c 70%);--capsh:0 6px 14px rgba(0,0,0,.65),inset 0 1px 1px rgba(255,255,255,.22),inset 0 -3px 8px rgba(0,0,0,.45);--caphit:0 1px 3px rgba(0,0,0,.6),inset 0 3px 10px rgba(0,0,0,.7);--lbl:rgba(255,255,255,.34)}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 html{height:100%;height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 html,body{margin:0;overflow:hidden;overscroll-behavior:none;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif}
@@ -81,17 +46,15 @@ header{display:flex;align-items:center;justify-content:space-between;height:44px
 #ticks line.on{stroke:var(--lit,var(--acc))}
 @supports not (color:color-mix(in srgb,red,blue)){#ticks line.on{stroke:var(--acc)}}
 .lim{position:absolute;bottom:0;font-size:10px;letter-spacing:.2em;color:var(--mute)}
-#knob{position:absolute;left:14%;top:14%;width:72%;height:72%;border-radius:50%;display:grid;place-items:center;isolation:isolate;background:var(--bg);box-shadow:-12px -12px 28px var(--hi),14px 16px 34px var(--lo),6px 8px 14px var(--lo);transition:transform .5s cubic-bezier(.34,1.56,.64,1),box-shadow .5s cubic-bezier(.34,1.56,.64,1)}
-.rg{position:absolute;inset:0;border-radius:50%;pointer-events:none}
-.rb{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(var(--ridge) 0 .55deg,transparent .55deg 1deg,var(--ridge2) 1deg 1.55deg,transparent 1.55deg 2deg);-webkit-mask-image:conic-gradient(from 0deg,transparent 0,transparent 9deg,#000 13deg,#000 347deg,transparent 351deg,transparent 360deg);mask-image:conic-gradient(from 0deg,transparent 0,transparent 9deg,#000 13deg,#000 347deg,transparent 351deg,transparent 360deg)}
-.pt{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 2px 2px rgba(0,0,0,.55))}
-.pt path{stroke:none}
-#knob.hit{transform:scale(.94);box-shadow:-3px -3px 9px var(--hi),4px 4px 11px var(--lo),0 0 0 2px var(--acc);transition-duration:.06s}
-#knob.hit::after{box-shadow:inset -3px -3px 8px var(--hi),inset 3px 3px 10px var(--lo)}
+#knob{position:absolute;left:14%;top:14%;width:72%;height:72%;border-radius:50%;display:grid;place-items:center;isolation:isolate;background:var(--sk);box-shadow:var(--sksh);transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+#knob::after{content:"";position:absolute;inset:9%;border-radius:50%;background:var(--cap);box-shadow:var(--capsh);transition:box-shadow .3s}
+.rg{position:absolute;inset:0;border-radius:50%;pointer-events:none;z-index:2}
+.bar{position:absolute;left:50%;top:13%;width:4.4%;height:12%;margin-left:-2.2%;border-radius:999px;background:linear-gradient(180deg,var(--gl),var(--acc));box-shadow:0 0 9px 1px color-mix(in srgb,var(--acc) 70%,transparent)}
+#knob span{position:relative;z-index:1;font-size:12px;font-weight:600;letter-spacing:.3em;text-indent:.3em;color:var(--lbl);transition:color .2s}
+#knob.hit{transform:scale(.96);transition-duration:.06s}
+#knob.hit::after{box-shadow:var(--caphit)}
 #knob.hit span{color:var(--acc)}
 .rip{position:absolute;left:14%;top:14%;width:72%;height:72%;border-radius:50%;border:2px solid var(--acc);pointer-events:none}
-#knob::after{content:"";position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 30% 24%,var(--b2),var(--b1));box-shadow:-5px -5px 12px var(--hi),7px 8px 18px var(--lo),inset 0 1px 1px var(--hl),inset 0 -4px 10px rgba(0,0,0,.25);transition:box-shadow .3s}
-#knob span{position:relative;z-index:1;font-size:12px;font-weight:600;letter-spacing:.3em;text-indent:.3em;color:var(--mute);transition:color .2s}
 .ctl{display:flex;align-items:center;justify-content:space-between;padding:4px 8px 0}
 .play{width:76px;height:76px}
 .play svg{width:28px;height:28px;fill:currentColor;stroke:none}
@@ -150,7 +113,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
     <div id="dial">
       <svg id="ticks" viewBox="0 0 100 100" aria-hidden="true"></svg>
       <span class="lim" style="left:2%">MIN</span><span class="lim" style="right:2%">MAX</span>
-      <div id="knob" role="button" aria-label="Tap"><i class="rg"><i class="rb"></i><svg class="pt" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 .5 43 13h7z" style="fill:var(--gl)"/><path d="M50 .5 57 13h-7z" style="fill:var(--acc)"/></svg></i><span>TAP</span></div>
+      <div id="knob" role="button" aria-label="Tap"><i class="rg"><i class="bar"></i></i><span>TAP</span></div>
     </div>
   </section>
 
@@ -311,6 +274,5 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
   buildList();buildDots();paint();
 })();
 </script>
-<script>if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
 </body>
 </html>
